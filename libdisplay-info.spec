@@ -53,6 +53,9 @@ Requires: %{libname} = %{EVRD}
 %description -n %{devname}
 Development files (Headers etc.) for %{name}.
 
+%prep -a
+%autosetup -n libdisplay-info-0.3.0
+
 %files
 %{_bindir}/*
 %if %{with compat32}
